@@ -1,36 +1,30 @@
 class Solution {
     public String longestCommonPrefix(String[] strs) {
-        Arrays.sort(strs);
-        String start = strs[0];
-        String last = strs[strs.length-1];
+        StringBuilder sb = new StringBuilder();
+
         int idx = 0;
-
-        System.out.println(start);
-        System.out.println(last);
         
+        while (true) {
+            char target = ' ';
 
-        if (start.equals(last)) {
-            return start;
-        }
+            for (int i=0; i < strs.length; i++) {
+                String current = strs[i];
 
-        if (start.isBlank() && last.isBlank()) {
-            return "";
-        }
+                if (current.length() <= idx) {
+                    return sb.toString();
+                }
 
-        if (start.isBlank() && !last.isBlank()) {
-            return "";
-        }
-        if (!start.isBlank() && last.isBlank()) {
-            return "";
-        }
-
-        while (idx != start.length()) {
-            if (start.charAt(idx) == last.charAt(idx)) {
-                idx++;
-            } else {
-                break;
+                if (i == 0) {
+                    target = current.charAt(idx);
+                    continue;
+                } 
+                if (target != current.charAt(idx)) {
+                    return sb.toString();
+                }
             }
+            sb.append(target);
+            idx++;
         }
-        return start.substring(0, idx);
     }
 }
+
