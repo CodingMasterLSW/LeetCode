@@ -18,6 +18,7 @@ practice codingTest
 | ------- | ------- |
 | [0001-two-sum](https://github.com/CodingMasterLSW/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/CodingMasterLSW/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
+| [0141-linked-list-cycle](https://github.com/CodingMasterLSW/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0242-valid-anagram](https://github.com/CodingMasterLSW/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/CodingMasterLSW/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/CodingMasterLSW/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -25,6 +26,7 @@ practice codingTest
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/CodingMasterLSW/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/CodingMasterLSW/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/CodingMasterLSW/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/CodingMasterLSW/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/CodingMasterLSW/LeetCode/tree/main/0344-reverse-string/) | Easy |
@@ -74,6 +76,7 @@ practice codingTest
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/CodingMasterLSW/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0141-linked-list-cycle](https://github.com/CodingMasterLSW/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/CodingMasterLSW/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/CodingMasterLSW/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
@@ -86,4 +89,8 @@ practice codingTest
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/CodingMasterLSW/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/CodingMasterLSW/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
